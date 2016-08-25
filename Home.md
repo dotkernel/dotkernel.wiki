@@ -1,1 +1,1 @@
-Welcome to the dotkernel wiki!
+# DotKernel contributors wiki
